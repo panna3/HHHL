@@ -1,0 +1,11 @@
+# secrets
+config.py
+*key*.txt
+
+# generated output
+__pycache__/
+result/
+*.png
+
+# editor/OS
+.DS_Store
