@@ -9,3 +9,6 @@ result/
 
 # editor/OS
 .DS_Store
+
+# run logs
+*.log
